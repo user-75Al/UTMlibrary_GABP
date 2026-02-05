@@ -6,15 +6,15 @@
   "compilationOptions": {},
   "targets": {
     ".NETCoreApp,Version=v8.0": {
-      "LibraryManagement/1.0.0": {
+      "Examen_P1_Progra/1.0.0": {
         "runtime": {
-          "LibraryManagement.dll": {}
+          "Examen_P1_Progra.dll": {}
         }
       }
     }
   },
   "libraries": {
-    "LibraryManagement/1.0.0": {
+    "Examen_P1_Progra/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

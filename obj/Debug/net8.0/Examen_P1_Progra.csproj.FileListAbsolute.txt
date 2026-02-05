@@ -1,0 +1,15 @@
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.AssemblyInfoInputs.cache
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.AssemblyInfo.cs
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.csproj.CoreCompileInputs.cache
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.sourcelink.json
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\bin\Debug\net8.0\Examen_P1_Progra.exe
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\bin\Debug\net8.0\Examen_P1_Progra.deps.json
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\bin\Debug\net8.0\Examen_P1_Progra.runtimeconfig.json
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\bin\Debug\net8.0\Examen_P1_Progra.dll
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\bin\Debug\net8.0\Examen_P1_Progra.pdb
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.dll
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\refint\Examen_P1_Progra.dll
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.pdb
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\Examen_P1_Progra.genruntimeconfig.cache
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\ref\Examen_P1_Progra.dll

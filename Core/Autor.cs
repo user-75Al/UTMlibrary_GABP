@@ -1,23 +1,25 @@
+using System;
+
 namespace Core
 {
     public class Autor
     {
         public string Nombre { get; set; }
         public string PaisOrigen { get; set; }
-        public int AñoNacimiento { get; set; }
+        public int AnioNacimiento { get; set; }
 
-        // Constructor con parámetros
-        public Autor(string nombre, string paisOrigen, int añoNacimiento)
+        public Autor(string nombre, string paisOrigen, int anioNacimiento)
         {
             Nombre = nombre;
             PaisOrigen = paisOrigen;
-            AñoNacimiento = añoNacimiento;
+            AnioNacimiento = anioNacimiento;
         }
 
-        // Método para mostrar información del autor
         public void MostrarInfo()
         {
-            Console.WriteLine($"- Autor: {Nombre}, Origen: {PaisOrigen}, Nacido: {AñoNacimiento}");
+            Console.WriteLine($"  Autor: {Nombre}");
+            Console.WriteLine($"    País de Origen: {PaisOrigen}");
+            Console.WriteLine($"    Año de Nacimiento: {AnioNacimiento}");
         }
     }
 }

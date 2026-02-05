@@ -1,162 +1,231 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Core; // Importa el namespace Core para acceder a Autor y Libro
+using Core; // Importa el namespace Core donde están las clases Autor y Libro
 
 namespace Application
 {
     public class Program
     {
-        // Lista para almacenar todos los libros en la biblioteca
-        private static List<Libro> biblioteca = new List<Libro>();
+        private static List<Libro> libros = new();
+        private static List<Autor> autores = new();
 
         public static void Main(string[] args)
         {
-            CargarDatosEjemplo(); // Cargar datos de ejemplo al iniciar la aplicación
-            MostrarMenu();       // Mostrar el menú interactivo
+            InicializarDatos();
+            MostrarMenu();
         }
 
-        // Carga datos de ejemplo de autores y libros en la biblioteca
-        private static void CargarDatosEjemplo()
+        private static void InicializarDatos()
         {
-            // Autores de ejemplo
-            Autor autor1 = new Autor("Isaac Asimov", "Rusia", 1920);
-            Autor autor2 = new Autor("Octavio Paz", "México", 1914);
-            Autor autor3 = new Autor("Ray Bradbury", "Estados Unidos", 1920);
-            Autor autor4 = new Autor("Ursula K. Le Guin", "Estados Unidos", 1929);
+            // --- Autores ---
+            var autorOctavioPaz = new Autor("Octavio Paz", "México", 1914);
+            var autorFrankHerbert = new Autor("Frank Herbert", "Estados Unidos", 1920);
+            var autorIsaacAsimov = new Autor("Isaac Asimov", "Rusia", 1920); // Aunque vivió la mayor parte en EE.UU.
+            var autorGeorgeOrwell = new Autor("George Orwell", "India Británica", 1903);
+            var autorGabrielGarciaMarquez = new Autor("Gabriel García Márquez", "Colombia", 1927);
+            var autorJKRowling = new Autor("J.K. Rowling", "Reino Unido", 1965);
 
-            // Libros de ejemplo
-            biblioteca.Add(new Libro(
-                "Fundación",
-                "978-0-553-80371-7",
-                "Ciencia Ficción",
-                1951,
-                "Doubleday",
-                new List<Autor> { autor1 }
-            ));
+            autores.Add(autorOctavioPaz);
+            autores.Add(autorFrankHerbert);
+            autores.Add(autorIsaacAsimov);
+            autores.Add(autorGeorgeOrwell);
+            autores.Add(autorGabrielGarciaMarquez);
+            autores.Add(autorJKRowling);
 
-            biblioteca.Add(new Libro(
-                "Yo, Robot",
-                "978-0-553-38256-3",
-                "Ciencia Ficción",
-                1950,
-                "Gnome Press",
-                new List<Autor> { autor1 }
-            ));
 
-            biblioteca.Add(new Libro(
-                "El laberinto de la soledad",
-                "978-968-16-0371-1",
+            // --- Libros ---
+            libros.Add(new Libro(
+                "El Laberinto de la Soledad",
+                "978-9681603507",
                 "Ensayo",
                 1950,
                 "Fondo de Cultura Económica",
-                new List<Autor> { autor2 }
+                new List<Autor> { autorOctavioPaz }
             ));
 
-            biblioteca.Add(new Libro(
-                "Crónicas Marcianas",
-                "978-0-307-47477-1",
-                "Ciencia Ficción",
-                1950,
-                "Doubleday",
-                new List<Autor> { autor3 }
+            libros.Add(new Libro(
+                "Piedra de Sol",
+                "978-9682300067",
+                "Poesía",
+                1957,
+                "Era",
+                new List<Autor> { autorOctavioPaz }
             ));
 
-            biblioteca.Add(new Libro(
-                "Un mago de Terramar",
-                "978-0-547-73926-2",
-                "Fantasía",
-                1968,
-                "Parnassus Press",
-                new List<Autor> { autor4 }
-            ));
-
-            biblioteca.Add(new Libro(
+            libros.Add(new Libro(
                 "Cien años de soledad",
-                "978-0-307-47477-1",
+                "978-0307474728",
                 "Realismo Mágico",
                 1967,
                 "Editorial Sudamericana",
-                new List<Autor> { new Autor("Gabriel García Márquez", "Colombia", 1927) }
+                new List<Autor> { autorGabrielGarciaMarquez }
+            ));
+
+            libros.Add(new Libro(
+                "Dune",
+                "978-0441172719",
+                "Ciencia Ficción",
+                1965,
+                "Chilton Books",
+                new List<Autor> { autorFrankHerbert }
+            ));
+
+            libros.Add(new Libro(
+                "Fundación",
+                "978-0553803712",
+                "Ciencia Ficción",
+                1951,
+                "Gnome Press",
+                new List<Autor> { autorIsaacAsimov }
+            ));
+
+            libros.Add(new Libro(
+                "1984",
+                "978-0451524935",
+                "Ciencia Ficción",
+                1949,
+                "Secker & Warburg",
+                new List<Autor> { autorGeorgeOrwell }
+            ));
+
+            libros.Add(new Libro(
+                "Harry Potter y la Piedra Filosofal",
+                "978-0747532743",
+                "Fantasía",
+                1997,
+                "Bloomsbury Publishing",
+                new List<Autor> { autorJKRowling }
+            ));
+
+             libros.Add(new Libro(
+                "El Aleph",
+                "978-8420471850",
+                "Ficción",
+                1949,
+                "Losada",
+                new List<Autor> { new Autor("Jorge Luis Borges", "Argentina", 1899) } // Nuevo autor para este libro
             ));
         }
 
-        // Muestra el menú interactivo al usuario
         private static void MostrarMenu()
         {
             bool salir = false;
             while (!salir)
             {
-                Console.WriteLine("--- Gestión de Biblioteca ---");
+                Console.WriteLine("\n--- MENÚ DE GESTIÓN DE BIBLIOTECA ---");
                 Console.WriteLine("1. Mostrar todos los libros");
-                Console.WriteLine("2. Obtener libros de Ciencia Ficción");
-                Console.WriteLine("3. Obtener libros de Octavio Paz");
-                Console.WriteLine("4. Salir");
+                Console.WriteLine("2. Mostrar todos los autores");
+                Console.WriteLine("3. Obtener todos los libros de Ciencia Ficción");
+                Console.WriteLine("4. Obtener todos los libros escritos por \"Octavio Paz\"");
+                Console.WriteLine("5. Salir del programa");
                 Console.Write("Seleccione una opción: ");
 
-                string? opcion = Console.ReadLine(); // Lee la entrada del usuario
-
-                switch (opcion)
+                string? input = Console.ReadLine();
+                if (int.TryParse(input, out int opcion))
                 {
-                    case "1":
-                        MostrarTodosLosLibros(biblioteca);
-                        break;
-                    case "2":
-                        List<Libro> librosCienciaFiccion = ObtenerLibrosCienciaFiccion();
-                        MostrarTodosLosLibros(librosCienciaFiccion);
-                        break;
-                    case "3":
-                        List<Libro> librosOctavioPaz = ObtenerLibrosDeOctavioPaz();
-                        MostrarTodosLosLibros(librosOctavioPaz);
-                        break;
-                    case "4":
-                        salir = true;
-                        Console.WriteLine("Saliendo de la aplicación. ¡Hasta luego!");
-                        break;
-                    default:
-                        Console.WriteLine("Opción no válida. Intente de nuevo.");
-                        break;
+                    switch (opcion)
+                    {
+                        case 1:
+                            MostrarTodosLibros();
+                            break;
+                        case 2:
+                            MostrarTodosAutores();
+                            break;
+                        case 3:
+                            ObtenerLibrosCienciaFiccion();
+                            break;
+                        case 4:
+                            ObtenerLibrosPorAutor("Octavio Paz");
+                            break;
+                        case 5:
+                            salir = true;
+                            Console.WriteLine("Saliendo del programa. ¡Hasta luego!");
+                            break;
+                        default:
+                            Console.WriteLine("Opción no válida. Por favor, intente de nuevo.");
+                            break;
+                    }
                 }
+                else
+                {
+                    Console.WriteLine("Entrada no válida. Por favor, ingrese un número.");
+                }
+                Console.WriteLine("\nPresione cualquier tecla para continuar...");
+                Console.ReadKey();
             }
         }
 
-        // Muestra una lista de libros (generalmente los resultados de un filtro)
-        private static void MostrarTodosLosLibros(List<Libro> librosAMostrar)
+        private static void MostrarTodosLibros()
         {
-            if (librosAMostrar != null && librosAMostrar.Any())
+            Console.WriteLine("\n--- TODOS LOS LIBROS ---");
+            if (libros.Any())
             {
-                Console.WriteLine("--- Libros Encontrados ---");
-                foreach (var libro in librosAMostrar)
+                foreach (var libro in libros)
                 {
                     libro.MostrarInfo();
                 }
             }
             else
             {
-                Console.WriteLine("No se encontraron libros con ese criterio.");
+                Console.WriteLine("No hay libros registrados.");
             }
         }
 
-        // Caso de uso: Obtener todos los libros de ciencia ficción
-        // Asume que "ciencia ficción" puede estar en 'Prensa' o 'Editorial'
-        private static List<Libro> ObtenerLibrosCienciaFiccion()
+        private static void MostrarTodosAutores()
         {
-            // LINQ para filtrar libros
-            return biblioteca.Where(libro =>
-                libro.Prensa.Contains("ciencia ficción", StringComparison.OrdinalIgnoreCase) ||
-                libro.Editorial.Contains("ciencia ficción", StringComparison.OrdinalIgnoreCase)
-            ).ToList();
+            Console.WriteLine("\n--- TODOS LOS AUTORES ---");
+            if (autores.Any())
+            {
+                foreach (var autor in autores)
+                {
+                    autor.MostrarInfo();
+                }
+            }
+            else
+            {
+                Console.WriteLine("No hay autores registrados.");
+            }
         }
 
-        // Caso de uso: Obtener todos los libros escritos por "Octavio Paz"
-        private static List<Libro> ObtenerLibrosDeOctavioPaz()
+        private static void ObtenerLibrosCienciaFiccion()
         {
-            // LINQ para filtrar libros que tengan a "Octavio Paz" entre sus autores
-            return biblioteca.Where(libro =>
-                libro.Autores.Any(autor =>
-                    autor.Nombre.Equals("Octavio Paz", StringComparison.OrdinalIgnoreCase)
-                )
-            ).ToList();
+            Console.WriteLine("\n--- LIBROS DE CIENCIA FICCIÓN ---");
+            // Usando LINQ para filtrar
+            var librosCienciaFiccion = libros.Where(l => l.Prensa.Equals("Ciencia Ficción", StringComparison.OrdinalIgnoreCase)).ToList();
+
+            if (librosCienciaFiccion.Any())
+            {
+                foreach (var libro in librosCienciaFiccion)
+                {
+                    libro.MostrarInfo();
+                }
+            }
+            else
+            {
+                Console.WriteLine("No se encontraron libros de Ciencia Ficción.");
+            }
+        }
+
+        private static void ObtenerLibrosPorAutor(string nombreAutor)
+        {
+            Console.WriteLine($"\n--- LIBROS ESCRITOS POR {nombreAutor.ToUpper()} ---");
+            // Usando LINQ para filtrar libros por un autor específico
+            var librosDelAutor = libros
+                                .Where(l => l.Autores != null && l.Autores.Any(a => a.Nombre.Equals(nombreAutor, StringComparison.OrdinalIgnoreCase)))
+                                .ToList();
+
+            if (librosDelAutor.Any())
+            {
+                foreach (var libro in librosDelAutor)
+                {
+                    libro.MostrarInfo();
+                }
+            }
+            else
+            {
+                Console.WriteLine($"No se encontraron libros escritos por {nombreAutor}.");
+            }
         }
     }
 }

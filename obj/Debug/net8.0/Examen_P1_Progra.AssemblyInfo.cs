@@ -10,12 +10,12 @@
 using System;
 using System.Reflection;
 
-[assembly: System.Reflection.AssemblyCompanyAttribute("LibraryManagement")]
+[assembly: System.Reflection.AssemblyCompanyAttribute("Examen_P1_Progra")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0735756a4e00e1119fdfac9f7cafa856aca402f2")]
-[assembly: System.Reflection.AssemblyProductAttribute("LibraryManagement")]
-[assembly: System.Reflection.AssemblyTitleAttribute("LibraryManagement")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c74fd128f24e66626bf2085c0996f5d206bf52a")]
+[assembly: System.Reflection.AssemblyProductAttribute("Examen_P1_Progra")]
+[assembly: System.Reflection.AssemblyTitleAttribute("Examen_P1_Progra")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
 
 // Generado por la clase WriteCodeFragment de MSBuild.

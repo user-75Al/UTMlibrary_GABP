@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\LibraryManagement.csproj",
-      "projectName": "LibraryManagement",
-      "projectPath": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\LibraryManagement.csproj",
+      "projectUniqueName": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\Examen_P1_Progra.csproj",
+      "projectName": "Examen_P1_Progra",
+      "projectPath": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\Examen_P1_Progra.csproj",
       "packagesPath": "C:\\Users\\aless\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\obj\\",
       "projectStyle": "PackageReference",

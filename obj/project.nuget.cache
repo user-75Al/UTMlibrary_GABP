@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "2YnK6xKO81o=",
+  "dgSpecHash": "zV9Mmvr7BdQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\LibraryManagement.csproj",
+  "projectFilePath": "C:\\Users\\aless\\Documents\\Proyectos_Progra\\Examen_P1_Progra\\Examen_P1_Progra.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aless\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
     "C:\\Users\\aless\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
