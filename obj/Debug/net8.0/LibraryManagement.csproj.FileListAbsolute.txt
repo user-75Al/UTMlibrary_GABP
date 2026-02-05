@@ -12,3 +12,4 @@ C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\refi
 C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\LibraryManagement.pdb
 C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\LibraryManagement.genruntimeconfig.cache
 C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\ref\LibraryManagement.dll
+C:\Users\aless\Documents\Proyectos_Progra\Examen_P1_Progra\obj\Debug\net8.0\LibraryManagement.sourcelink.json
